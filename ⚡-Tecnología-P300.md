@@ -247,4 +247,4 @@ Aplicamos los principios del P300 para crear una interfaz con ChatGPT:
 
 ---
 
-**Próximo:** [[Arquitectura del Sistema](https://claude.ai/chat/Arquitectura-del-Sistema)](Arquitectura-del-Sistema) - Descubre cómo integramos el P300 con ChatGPT
+**Próximo:**(Arquitectura-del-Sistema) - Descubre cómo integramos el P300 con ChatGPT
