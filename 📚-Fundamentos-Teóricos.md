@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>📚 Fundamentos Teóricos</h1>
 <h2>🧠 Electroencefalografía (EEG)</h2>
 <h3>¿Qué es el EEG?</h3>
 <p>La <strong>electroencefalografía</strong> es una técnica de monitorización neurofisiológica que registra la actividad eléctrica del cerebro mediante electrodos colocados en el cuero cabelludo. Cada pensamiento, movimiento o percepción genera patrones únicos de actividad eléctrica que pueden ser capturados y analizados.</p>
