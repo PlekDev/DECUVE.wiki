@@ -682,5 +682,3 @@ En lugar de seleccionar letras de un teclado, el usuario podría "escribirlas" o
 - 🗳️ **Participación cívica**: Votar, opinar, decidir
 
 ---
-
-**Próximo:**  - Configura el sistema paso a paso
