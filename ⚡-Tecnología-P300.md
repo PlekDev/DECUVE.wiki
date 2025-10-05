@@ -246,5 +246,3 @@ Aplicamos los principios del P300 para crear una interfaz con ChatGPT:
 - **Agüero et al. (2021)**: "Control de robot humanoide con ondas P300"
 
 ---
-
-**Próximo:**(Arquitectura-del-Sistema) - Descubre cómo integramos el P300 con ChatGPT
