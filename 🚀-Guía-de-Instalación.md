@@ -710,8 +710,6 @@ LANGUAGE=es  # Español
 
 1. **Documentación oficial**: Este Wiki
 2. **Issues de GitHub**: Reportar bugs o pedir features
-3. **Discussions**: Preguntas generales y compartir experiencias
-4. **Discord/Slack**: Comunidad en tiempo real (link en README)
 
 ### Reportar un Problema
 
