@@ -37,7 +37,7 @@ git --version
 
 ```bash
 # Clonar proyecto
-git clone https://github.com/tu-usuario/connect-brain-chatgpt.git
+git clone https://github.com/PlekDev/DECUVE.git
 cd connect-brain-chatgpt
 
 # Verificar contenido
