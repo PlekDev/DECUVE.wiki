@@ -540,7 +540,3 @@ class DebugMode:
         # Metadata (configuración, usuario, etc.)
         pass
 ```
-
----
-
-**Próximo:**(Implementación-Técnica) - Código detallado y ejemplos prácticos
