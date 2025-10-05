@@ -7,13 +7,13 @@
 📄 "Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials"
 - *Electroencephalography and Clinical Neurophysiology, 70(6), 510-523*
 - **Importancia**: Primer sistema de deletreo usando P300
-- **Link**: [[DOI: 10.1016/0013-4694(88)90149-6](https://doi.org/10.1016/0013-4694(88)90149-6)](https://doi.org/10.1016/0013-4694(88)90149-6)
+- **Link**: (https://doi.org/10.1016/0013-4694(88)90149-6)
 
 **Sutton, S., Braren, M., Zubin, J., & John, E. R. (1965)**
 📄 "Evoked-potential correlates of stimulus uncertainty"
 - *Science, 150(3700), 1187-1188*
 - **Importancia**: Descubrimiento original del componente P300
-- **Link**: [[DOI: 10.1126/science.150.3700.1187](https://doi.org/10.1126/science.150.3700.1187)](https://doi.org/10.1126/science.150.3700.1187)
+- **Link**: (https://doi.org/10.1126/science.150.3700.1187)
 
 ### BCI y Sistemas de Comunicación
 
@@ -21,13 +21,13 @@
 📄 "Brain-computer interfaces for communication and control"
 - *Clinical Neurophysiology, 113(6), 767-791*
 - **Importancia**: Revisión exhaustiva de sistemas BCI
-- **Link**: [[DOI: 10.1016/S1388-2457(02)00057-3](https://doi.org/10.1016/S1388-2457(02)00057-3)](https://doi.org/10.1016/S1388-2457(02)00057-3)
+- **Link**: (https://doi.org/10.1016/S1388-2457(02)00057-3)
 
 **Sellers, E. W., & Donchin, E. (2006)**
 📄 "A P300-based brain-computer interface: Initial tests by ALS patients"
 - *Clinical Neurophysiology, 117(3), 538-548*
 - **Importancia**: Validación con pacientes reales de ELA
-- **Link**: [[DOI: 10.1016/j.clinph.2005.11.013](https://doi.org/10.1016/j.clinph.2005.11.013)](https://doi.org/10.1016/j.clinph.2005.11.013)
+- **Link**: (https://doi.org/10.1016/j.clinph.2005.11.013)
 
 ### Investigaciones Aplicadas al Proyecto
 
@@ -36,14 +36,14 @@
 - **Importancia**: Demuestra posibilidad de detectar escritura mental
 - **Metodología**: Transformada Wavelet para análisis
 - **Resultados**: 78% de precisión en clasificación
-- **Link**: [[ResearchGate](https://www.researchgate.net/publication/319598734)](https://www.researchgate.net/publication/319598734)
+- **Link**: (https://www.researchgate.net/publication/319598734)
 
 **Agüero, E., et al. (2021)**
 📄 "Control de un robot humanoide haciendo uso de una interfaz cerebro-computador con ondas P300"
 - **Importancia**: Control robótico en tiempo real con P300
 - **Implementación**: Raspberry Pi + UDP + Robot humanoide
 - **Aplicación**: Comunicación y expresión emocional
-- **Link**: [[ResearchGate](https://www.researchgate.net/publication/351633873)](https://www.researchgate.net/publication/351633873)
+- **Link**: (https://www.researchgate.net/publication/351633873)
 
 ## 🎥 Videos y Recursos Multimedia
 
