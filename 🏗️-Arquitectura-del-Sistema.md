@@ -543,4 +543,4 @@ class DebugMode:
 
 ---
 
-**Próximo:** [[Implementación Técnica](https://claude.ai/chat/Implementaci%C3%B3n-T%C3%A9cnica)](Implementación-Técnica) - Código detallado y ejemplos prácticos
+**Próximo:**(Implementación-Técnica) - Código detallado y ejemplos prácticos
